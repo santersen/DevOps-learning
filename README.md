@@ -15,5 +15,9 @@ This repository is created to document learning process in IT Infrastructure and
 ### Learning Progress 
 - [x] Repository setup and structure definition
 - [x] Review basic Linux CLI commands (cd, ls..)
-- [ ] Understand Docker container vs image concepts
-- [ ] Overview of CI/CD concepts
+- [x] Overview Docker container vs image concepts
+- [x] Overview of CI/CD concepts
+- [x] Overview GIT usage and functions (git init, git log..)
+- [x] Overview GITLAB usage
+- [x] Practice Basic Data Analysis Python commands
+- [ ] Use GIT commands to commit Python practice files
